@@ -101,14 +101,6 @@ This eliminates the need for manual terminal commands and file navigation.
 
 ---
 
-## 4. Suggested Screenshots to Add
-
-* Terminal screenshot showing script execution.
-* Screenshot of Wapiti running.
-* Screenshot of the generated HTML report.
-* Screenshot of Gruyere application before scanning.
-
----
 
 ## 5. Conclusion
 
